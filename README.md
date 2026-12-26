@@ -144,6 +144,7 @@ number theory through visual experimentation.
 - Interactive adjustment of the rotation parameter
 - Customizable number of points
 - Adjustable point size
+- Adjustable shape
 - Black-and-white pattern generation
 - Real-time visualization
 - Export patterns in PNG, SVG, and PDF formats
