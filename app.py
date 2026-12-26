@@ -23,9 +23,32 @@ size = st.slider(
     1, 100, 40
 )
 
+# Marker shape selection
+markers = {
+    "Circle": "o",
+    "Square": "s",
+    "Triangle": "^",
+    "Down triangle": "v",
+    "Diamond": "D",
+    "Star": "*",
+    "Pentagon": "p",
+    "Hexagon": "h",
+    "Cross": "X",
+    "Plus": "P"
+}
+
+shape = st.selectbox(
+    label="Marker shape",
+    options=list(markers.keys())
+)
+
 x, y = generate_points(alpha, n_points)
 
-fig = draw_pattern(x, y, size)
+fig = draw_pattern(
+    x, y,
+    size=size,
+    marker=markers[shape]
+)
 
 st.pyplot(fig)
 
