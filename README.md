@@ -131,6 +131,14 @@ substantially different visual patterns.
 This makes phyllotaxis an interesting subject for exploring
 number theory through visual experimentation.
 
+## Pattern Gallery
+
+| α = 1/4 | α = 0.245 | α = 1/3 |
+| :---: | :---: | :---: |
+| ![](examples/rotation_025.png) | ![](examples/rotation_0245.png) | ![](examples/rotation_0333.png) |
+| α = 0.407 | Golden angle | α = π − 3 |
+| ![](examples/rotation_0407.png) | ![](examples/golden_angle.png) | ![](examples/pi_rotation.png) |
+
 ## Features
 
 - Interactive adjustment of the rotation parameter
