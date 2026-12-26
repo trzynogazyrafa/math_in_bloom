@@ -1,4 +1,5 @@
 import streamlit as st
+from io import BytesIO
 
 from generator import generate_points
 from visualization import draw_pattern
@@ -27,3 +28,33 @@ x, y = generate_points(alpha, n_points)
 fig = draw_pattern(x, y, size)
 
 st.pyplot(fig)
+
+formats = {
+    "png": "image/png",
+    "svg": "image/svg+xml",
+    "pdf": "application/pdf"
+}
+
+columns = st.columns(len(formats))
+
+for col, (fmt, mime) in zip(columns, formats.items()):
+
+    buffer = BytesIO()
+
+    fig.savefig(
+        buffer,
+        format=fmt,
+        dpi=300,
+        bbox_inches="tight",
+        facecolor="white"
+    )
+
+    buffer.seek(0)
+
+    with col:
+        st.download_button(
+            label=f"Download {fmt.upper()}",
+            data=buffer,
+            file_name=f"math_in_bloom_{alpha:.6f}.{fmt}",
+            mime=mime
+        )
