@@ -146,6 +146,7 @@ number theory through visual experimentation.
 - Adjustable point size
 - Black-and-white pattern generation
 - Real-time visualization
+- Export patterns in PNG, SVG, and PDF formats
 
 ## Technologies
 
@@ -205,7 +206,6 @@ streamlit run app.py
 
 ## Future development
 
-- Export patterns as PNG, SVG, and PDF files
 - Alternative radial growth functions
 - Adjustable circle outlines and fill styles
 - Visualization of Fibonacci spirals
