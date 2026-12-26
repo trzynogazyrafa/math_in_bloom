@@ -161,14 +161,26 @@ math_in_bloom/
 ├── app.py
 ├── generator.py
 ├── visualization.py
+├── generate_gallery.py
 ├── requirements.txt
-└── README.md
+├── README.md
+└── examples/
+    ├── rotation_025.png
+    ├── rotation_0245.png
+    ├── rotation_0333.png
+    ├── rotation_0407.png
+    ├── golden_angle.png
+    └── pi_rotation.png
 ```
 
-- `app.py` — interactive Streamlit interface
-- `generator.py` — mathematical model and point generation
-- `visualization.py` — rendering and graphical representation
-- `requirements.txt` — project dependencies
+- `app.py` — interactive Streamlit application and user interface.
+- `generator.py` — mathematical model and point generation.
+- `visualization.py` — graphical representation of phyllotactic patterns.
+- `generate_gallery.py` — automated generation of example patterns.
+- `requirements.txt` — project dependencies.
+- `README.md` — project documentation and mathematical background.
+- `examples/` — gallery of generated patterns illustrating the effects
+  of different rotation parameters.
 
 ## Installation
 
