@@ -208,14 +208,13 @@ streamlit run app.py
 ## Future development
 
 - Alternative radial growth functions
-- Adjustable circle outlines and fill styles
 - Visualization of Fibonacci spirals
 - Interactive exploration of rational and irrational rotations
 - Continued fraction analysis
 - Automatic detection of spiral families
 - Analysis of distances between neighboring points
 - Comparison of point distribution uniformity
-- Gallery of mathematically interesting patterns
+
 
 ## Project motivation
 
