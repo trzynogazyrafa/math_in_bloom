@@ -131,7 +131,7 @@ substantially different visual patterns.
 This makes phyllotaxis an interesting subject for exploring
 number theory through visual experimentation.
 
-## Pattern Gallery
+## Pattern gallery
 
 | α = 1/4 | α = 0.245 | α = 1/3 |
 | :---: | :---: | :---: |
